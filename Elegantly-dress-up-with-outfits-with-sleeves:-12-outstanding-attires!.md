@@ -1,4 +1,4 @@
-If we talk about any generation whether old or recent, in every generation women are having their own style of dressing up. Different types of designs and trends are famous for any particular time. It’s like a rotation, designers blend old fashion trends with new innovative ideas to make the best attire to make women look more and more beautiful and classy. Every woman old or young wants to look classy and elegant. Designers make [outstanding prom dresses](https://www.rachelallan.com/prom-dresses/) using and considering different fabrics, styles, colors, necklines and sleeves designs.
+If we talk about any generation whether old or recent, in every generation women are having their own style of dressing up. Different types of designs and trends are famous for any particular time. It’s like a rotation, designers blend old fashion trends with new innovative ideas to make the best attire to make women look more and more beautiful and classy. Every woman old or young wants to look classy and elegant. Designers make outstanding [prom gowns](https://www.rachelallan.com/prom-dresses/) using and considering different fabrics, styles, colors, necklines and sleeves designs.
 
 Sleeves styles also play a major role to give a shape. When a lady is somewhat overweight, at that point her vulnerability about dressing declines. Indeed, there is an awesome solution related to evening or party dresses. Single shade dresses look the best with sleeves. Thus, make certain that you select the best shading that suits your appearance and also as per the mindset of the occasion. The outfits which have sleeves are the best decision for ladies who want to look sophisticated and comfortable. 
 
@@ -10,7 +10,7 @@ Sleeve length changes with the style, and it ought to look good with the design.
 
 If you require a sleeved dress, you will find the ideal fit in Rachel Allan spring 2018 collection of designer dresses. You will discover semi-formal or party gowns with sleeves and outfits of all assortments. If you are going to nominal cool season party, a knee-length dress with sleeves is classy options that will keep you warm throughout the night. A two-piece dress with cap sleeves or a short dress with lace is ideal for prom night.
 
-![Evening Gowns Style 5944](http://www.rachelallan.com/uploads/products/5944_7436(3).jpg)
+![Red prom dresses](https://www.rachelallan.com/uploads/section/1400/1808x1046-PROM2-70.jpg)
 
 1.	Prom Gowns in black color always look stunning on any type of body shape. If you want an elegant and slimmer look for any party, you can try a jersey gown which is having an open shoulder full sleeves and a beautiful detailing is done on it and on high neckline. 
 
@@ -18,7 +18,7 @@ If you require a sleeved dress, you will find the ideal fit in Rachel Allan spri
 
 3.	Long sleeves cover your whole hand until your wrist. Pretty black prom dresses are cozy and beguiling. These sleeve designs influence your arms to appear extended by concealing the flab. 
 
-•	A black or [marsala couture gown](https://www.rachelallan.com/couture-dresses/) with sophisticated embellishment on arms area and at the bodice is a perfect choice for any award function. The keyhole cutout adds a glamorous touch to the attire. 
+•	A black or marsala [couture dresses](https://www.rachelallan.com/couture-dresses/) for red carpet events with sophisticated embellishment on arms area and at the bodice is a perfect choice for any award function. The keyhole cutout adds a glamorous touch to the attire. 
 
 •	You can try long pageant gowns designed in navy organza with beautiful detailing on bodice and arms area which is having long skin tight sleeves. It gives a hot appearance with plunging neckline and high front slit at the bottom.
 
@@ -34,7 +34,7 @@ If you require a sleeved dress, you will find the ideal fit in Rachel Allan spri
 
 8.	A since quite a while ago sleeved dress made of the lace is ideal for party and other more formal occasions, a dress gives included scope, yet includes a touch of sophistication and sentiment. When you want to look Sophisticated and elegant, a reception dress of lace sleeves and off the shoulder neckline in mermaid style is big yes for you to wear it. 
 
-![romper dresses](http://www.rachelallan.com/uploads/products/5992_9004(1).jpg)
+![White Couture Dresses](https://www.rachelallan.com/uploads/section/1400/984x1048-COUTURE-70.jpg)
 
 9.	The cold shoulders have emerged like a fire in the course of the last couple of seasons. Individuals who are not happy with wearing sleeveless dresses can attempt this design since it isn't totally open, yet trendy. When you wear in white the cold shoulder jersey dress with tulle sleeves sliding to the bottom with delicate beadwork looks awesome in any gathering.
 
